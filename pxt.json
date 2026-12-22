@@ -1,0 +1,13 @@
+{
+    "name": "zplay-school-test",
+    "description": "ZPLAY school environment test courses",
+    "dependencies": {
+        "core": "*",
+        "builder": "*"
+    },
+    "files": [
+        "README.md",
+        "ckey.md",
+        "student.md"
+    ]
+}
